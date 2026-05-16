@@ -1,0 +1,2 @@
+# newhsk2lesson06
+LCN NEW HSK2 LESSON 06
